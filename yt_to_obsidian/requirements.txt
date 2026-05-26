@@ -1,0 +1,11 @@
+# Core pipeline
+yt-dlp>=2024.0.0            # download video + audio (needs ffmpeg on PATH)
+faster-whisper>=1.0.0       # local GPU transcription (CTranslate2 backend)
+youtube-transcript-api>=0.6.2  # fast path: pull existing YouTube captions
+
+# Optional: --describe (local vision-language model for frame descriptions)
+# transformers>=4.44.0
+# pillow>=10.0.0
+# einops                    # required by moondream2's remote code
+# torch  -- install the CUDA build from https://pytorch.org for GPU use,
+#           e.g. on an RTX 50-series card use a recent cu12x wheel.
